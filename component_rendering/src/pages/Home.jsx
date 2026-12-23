@@ -1,0 +1,23 @@
+import Product from "../components/Product";
+
+const Home = () => {
+
+    function selectedProduct(productName){
+        console.log(productName);
+    }
+  return (
+    <>
+    <div>Home</div>
+    <div>Register</div>
+    <div className="flex justify-content-center">
+    <Product selectedProduct={selectedProduct} pdtName="Laptop"/>
+    <Product selectedProduct={selectedProduct} pdtName="Mobile"/>
+    <Product selectedProduct={selectedProduct} pdtName="TV"/>
+
+    </div>
+    
+    </>
+  )
+}
+
+export default Home;
